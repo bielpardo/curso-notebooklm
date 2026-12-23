@@ -11,9 +11,9 @@ Acesse o notebook completo e interativo no link abaixo:
 
 | Fonte | Tipo | Por que confio nessa fonte |
 | :--- | :--- | :--- |
-| [Guia de Estudo.pdf](materiais/Guia%20de%20Estudo.pdf) | Guia de estudo (PDF, 5 páginas) | Sintetiza de forma estruturada os fundamentos de OO, UML, Análise de Robustez (Ivar Jacobson), questionário de compreensão, questões em ensaio e glossário técnico[cite: 1, 2, 3, 4, 5]. |
-| [Slides.pdf](materiais/Slides.pdf) | Apresentação de slides (PDF, 15 páginas) | Dossiê técnico visual gerado pelo notebook cobrindo paradigmas, os 4 pilares da OO, visões da UML, Casos de Uso, Diagrama de Classes, padrão BCE, Diagramas de Sequência, Estados, Atividades, Design by Contract e persistência relacional[cite: 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]. |
-| [Mapa Mental.jpg](materiais/Mapa%20Mental.png) | Mapa mental (Imagem) | Visão panorâmica e hierárquica dos tópicos centrais da disciplina e suas ramificações[cite: 6]. |
+| [Guia de Estudo.pdf](Materiais/Guia%20de%20Estudo.pdf) | Guia de estudo (PDF, 5 páginas) | Sintetiza de forma estruturada os fundamentos de OO, UML, Análise de Robustez (Ivar Jacobson), questionário de compreensão, questões em ensaio e glossário técnico[cite: 1, 2, 3, 4, 5]. |
+| [Slides.pdf](Materiais/Slides.pdf) | Apresentação de slides (PDF, 15 páginas) | Dossiê técnico visual gerado pelo notebook cobrindo paradigmas, os 4 pilares da OO, visões da UML, Casos de Uso, Diagrama de Classes, padrão BCE, Diagramas de Sequência, Estados, Atividades, Design by Contract e persistência relacional[cite: 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]. |
+| [Mapa Mental.jpg](Materiais/Mapa%20Mental.png) | Mapa mental (Imagem) | Visão panorâmica e hierárquica dos tópicos centrais da disciplina e suas ramificações[cite: 6]. |
 
 ## Diretriz de comportamento do notebook
 Para manter as explicações claras, didáticas e acessíveis, configurei a seguinte diretriz no notebook:
@@ -29,7 +29,7 @@ Para manter as explicações claras, didáticas e acessíveis, configurei a segu
   - **Introduzidos na UML 2.0:** Estrutura Composta, Temporização e Visão Geral da Interação.
 - **Fonte(s) citada(s):** Fontes internas do notebook com citações numeradas `[1]` a `[20]` diretamente na resposta (como evidenciado no print abaixo)[cite: 7].
 - **Evidência visual:**
-  ![Print da Pergunta 1 com citações](prints/Questão%201.png)
+  ![Print da Pergunta 1 com citações](Prints/Questão%201.png)
 
 ### 2. Como funciona o Diagrama de Classes?
 - **Resposta resumida:** É o diagrama mais rico em notação da UML e representa a estrutura estática do sistema, acompanhando o projeto desde a análise até o detalhamento técnico. Ele se apoia em dois pilares:
@@ -37,7 +37,7 @@ Para manter as explicações claras, didáticas e acessíveis, configurei a segu
   - **Relacionamentos:** **Associação** (com multiplicidade, nome, papéis, reflexiva, classe associativa e n-ária), **Agregação e Composição** (todo-parte, losango branco e negro), **Generalização/Especialização (Herança)** (triângulo vazio apontando para a superclasse) e **Dependência**.
 - **Fonte(s) citada(s):** Fontes internas do notebook com citações numeradas `[1]` a `[30]` diretamente na resposta (como evidenciado no print abaixo)[cite: 8].
 - **Evidência visual:**
-  ![Print da Pergunta 2 com citações](prints/Questão%202.png)
+  ![Print da Pergunta 2 com citações](Prints/Questão%202.png)
 
 ### 3. Quais são as diferenças entre agregação e composição?
 - **Resposta resumida:** Ambas são associações especiais todo-parte assimétricas que propagam comportamento do todo para as partes, mas diferem em três pontos principais:
@@ -50,9 +50,9 @@ Para manter as explicações claras, didáticas e acessíveis, configurei a segu
 
 - **Fonte(s) citada(s):** Fontes internas do notebook com citações numeradas `[1]` a `[9]` diretamente na resposta (como evidenciado no print abaixo)[cite: 9].
 - **Evidência visual:**
-  ![Print da Pergunta 3 com citações](prints/Questão%203.png)
+  ![Print da Pergunta 3 com citações](Prints/Questão%203.png)
 
 ## Materiais complementares
-- **Guia de Estudo (PDF):** [Guia de Estudo.pdf](materiais/Guia%20de%20Estudo.pdf)
-- **Apresentação de Slides (PDF):** [Slides.pdf](materiais/Slides.pdf)
-- **Mapa Mental (Imagem):** [Mapa Mental.jpg](materiais/Mapa%20Mental.png)
+- **Guia de Estudo (PDF):** [Guia de Estudo.pdf](Materiais/Guia%20de%20Estudo.pdf)
+- **Apresentação de Slides (PDF):** [Slides.pdf](Materiais/Slides.pdf)
+- **Mapa Mental (Imagem):** [Mapa Mental.jpg](Materiais/Mapa%20Mental.png)
